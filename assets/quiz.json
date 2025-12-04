@@ -1,0 +1,28 @@
+{
+  "questions": [
+    {
+      "title": "What is the capital of France?",
+      "choices": ["Paris", "London", "Rome", "Berlin"],
+      "goodChoice": "Paris",
+      "point": 1
+    },
+    {
+      "title": "Which planet is known as the Red Planet?",
+      "choices": ["Earth", "Mars", "Jupiter", "Venus"],
+      "goodChoice": "Mars",
+      "point": 1
+    },
+    {
+      "title": "Which language is used to develop Flutter apps?",
+      "choices": ["Java", "Dart", "Kotlin", "Swift"],
+      "goodChoice": "Dart",
+      "point": 1
+    },
+    {
+      "title": "2 + 2 = ?",
+      "choices": ["3", "4", "5", "6"],
+      "goodChoice": "4",
+      "point": 1
+    }
+  ]
+}
